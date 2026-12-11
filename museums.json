@@ -125,7 +125,7 @@
   "c": "DE",
   "ko": "알테 피나코테크",
   "en": "Alte Pinakothek",
-  "n": 154
+  "n": 155
  },
  {
   "k": "staedel",
@@ -165,7 +165,7 @@
   "c": "RU",
   "ko": "에르미타주 미술관",
   "en": "Hermitage Museum",
-  "n": 3462
+  "n": 3463
  },
  {
   "k": "natmus",
@@ -333,7 +333,7 @@
   "c": "GB",
   "ko": "월리스 컬렉션",
   "en": "Wallace Collection",
-  "n": 654
+  "n": 655
  },
  {
   "k": "franshals",
@@ -453,7 +453,7 @@
   "c": "DE",
   "ko": "바이에른 주립회화컬렉션",
   "en": "Bavarian State Painting Collections",
-  "n": 9653
+  "n": 9654
  },
  {
   "k": "wallraf",
@@ -717,7 +717,7 @@
   "c": "US",
   "ko": "인디애나폴리스 미술관",
   "en": "Indianapolis Museum of Art",
-  "n": 846
+  "n": 847
  },
  {
   "k": "slam",
@@ -789,7 +789,7 @@
   "c": "AU",
   "ko": "호주 국립미술관",
   "en": "National Gallery of Australia",
-  "n": 96
+  "n": 97
  },
  {
   "k": "tepapa",
@@ -1397,7 +1397,7 @@
   "c": "DE",
   "ko": "드레스덴 국립미술관",
   "en": "Dresden State Art Collections",
-  "n": 1642
+  "n": 1643
  },
  {
   "k": "lenbach",
@@ -1525,7 +1525,7 @@
   "c": "US",
   "ko": "샌디에이고 미술관",
   "en": "San Diego Museum of Art",
-  "n": 382
+  "n": 383
  },
  {
   "k": "gardner",
@@ -1981,7 +1981,7 @@
   "c": "IT",
   "ko": "볼로냐 국립 미술관",
   "en": "Pinacoteca Nazionale di Bologna",
-  "n": 142
+  "n": 143
  },
  {
   "k": "bergen",
@@ -2213,7 +2213,7 @@
   "c": "IT",
   "ko": "폴디 페촐리 미술관",
   "en": "Museo Poldi Pezzoli",
-  "n": 94
+  "n": 95
  },
  {
   "k": "illescas",
@@ -2357,7 +2357,7 @@
   "c": "NL",
   "ko": "카타레이너콘벤트 박물관",
   "en": "Museum Catharijneconvent",
-  "n": 204
+  "n": 221
  },
  {
   "k": "sanmarco",
@@ -2421,7 +2421,7 @@
   "c": "DE",
   "ko": "슈프렝겔 미술관",
   "en": "Sprengel Museum",
-  "n": 50
+  "n": 51
  },
  {
   "k": "liege",
@@ -2485,7 +2485,7 @@
   "c": "GB",
   "ko": "National Library of Wales",
   "en": "National Library of Wales",
-  "n": 946
+  "n": 947
  },
  {
   "k": "ferens",
@@ -2861,7 +2861,7 @@
   "c": "IT",
   "ko": "Musei di Strada Nuova",
   "en": "Musei di Strada Nuova",
-  "n": 141
+  "n": 142
  },
  {
   "k": "kunstpalast",
@@ -2973,7 +2973,7 @@
   "c": "IT",
   "ko": "Pinacoteca Nazionale, Siena",
   "en": "Pinacoteca Nazionale, Siena",
-  "n": 95
+  "n": 99
  },
  {
   "k": "goya",
@@ -2989,7 +2989,7 @@
   "c": "JP",
   "ko": "아티존 미술관",
   "en": "Artizon Museum",
-  "n": 90
+  "n": 89
  },
  {
   "k": "beauxcaen",
@@ -3085,7 +3085,7 @@
   "c": "FR",
   "ko": "파리시립현대미술관",
   "en": "Musée d'art moderne de Paris",
-  "n": 74
+  "n": 73
  },
  {
   "k": "stavanger",
@@ -3869,7 +3869,7 @@
   "c": "PL",
   "ko": "Jagiellonian University Museum",
   "en": "Jagiellonian University Museum",
-  "n": 19
+  "n": 22
  },
  {
   "k": "cohue",
@@ -4813,7 +4813,7 @@
   "c": "IT",
   "ko": "Galleria Regionale della Sicilia",
   "en": "Galleria Regionale della Sicilia",
-  "n": 4
+  "n": 5
  },
  {
   "k": "culturalhistorymag",
