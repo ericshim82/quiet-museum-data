@@ -5,7 +5,7 @@
   "c": "FR",
   "ko": "루브르 박물관",
   "en": "Louvre",
-  "n": 4911
+  "n": 4910
  },
  {
   "k": "orsay",
@@ -29,7 +29,7 @@
   "c": "GB",
   "ko": "내셔널 갤러리",
   "en": "National Gallery",
-  "n": 3989
+  "n": 3988
  },
  {
   "k": "british",
@@ -69,7 +69,7 @@
   "c": "NL",
   "ko": "반 고흐 미술관",
   "en": "Van Gogh Museum",
-  "n": 631
+  "n": 632
  },
  {
   "k": "maurits",
@@ -373,7 +373,7 @@
   "c": "BE",
   "ko": "흐루닝어 미술관",
   "en": "Groeningemuseum",
-  "n": 713
+  "n": 714
  },
  {
   "k": "borghese",
@@ -421,7 +421,7 @@
   "c": "ES",
   "ko": "카탈루냐 국립미술관",
   "en": "Museu Nacional d'Art de Catalunya",
-  "n": 1159
+  "n": 1158
  },
  {
   "k": "bilbao",
@@ -445,7 +445,7 @@
   "c": "PT",
   "ko": "굴벤키안 미술관",
   "en": "Calouste Gulbenkian Museum",
-  "n": 113
+  "n": 114
  },
  {
   "k": "bstgs",
@@ -469,7 +469,7 @@
   "c": "DE",
   "ko": "함부르크 쿤스트할레",
   "en": "Hamburger Kunsthalle",
-  "n": 456
+  "n": 459
  },
  {
   "k": "stuttgart",
@@ -493,7 +493,7 @@
   "c": "CH",
   "ko": "취리히 미술관",
   "en": "Kunsthaus Zürich",
-  "n": 1104
+  "n": 1103
  },
  {
   "k": "ngi",
@@ -573,7 +573,7 @@
   "c": "PL",
   "ko": "바르샤바 국립박물관",
   "en": "National Museum in Warsaw",
-  "n": 6295
+  "n": 6294
  },
  {
   "k": "krakow",
@@ -973,7 +973,7 @@
   "c": "DE",
   "ko": "베를린 구 국립미술관",
   "en": "Alte Nationalgalerie",
-  "n": 708
+  "n": 709
  },
  {
   "k": "leipzig",
@@ -1301,7 +1301,7 @@
   "c": "GB",
   "ko": "코톨드 갤러리",
   "en": "Courtauld Gallery",
-  "n": 382
+  "n": 381
  },
  {
   "k": "royalacad",
@@ -1397,7 +1397,7 @@
   "c": "DE",
   "ko": "드레스덴 국립미술관",
   "en": "Dresden State Art Collections",
-  "n": 1677
+  "n": 1678
  },
  {
   "k": "lenbach",
@@ -1413,7 +1413,7 @@
   "c": "DE",
   "ko": "카셀 미술관",
   "en": "Hessen Kassel Heritage",
-  "n": 445
+  "n": 446
  },
  {
   "k": "augustiner",
@@ -1613,7 +1613,7 @@
   "c": "GB",
   "ko": "테이트 (전체 컬렉션)",
   "en": "Tate (whole collection)",
-  "n": 2270
+  "n": 2267
  },
  {
   "k": "rce",
@@ -1717,7 +1717,7 @@
   "c": "GB",
   "ko": "헌터리언 미술관",
   "en": "Hunterian Art Gallery",
-  "n": 473
+  "n": 474
  },
  {
   "k": "shipley",
@@ -1749,7 +1749,7 @@
   "c": "GB",
   "ko": "러셀 코츠 미술관",
   "en": "Russell-Cotes Art Gallery",
-  "n": 422
+  "n": 423
  },
  {
   "k": "besancon",
@@ -1885,7 +1885,7 @@
   "c": "IT",
   "ko": "산 루이지 데이 프란체시 성당",
   "en": "San Luigi dei Francesi",
-  "n": 3
+  "n": 2
  },
  {
   "k": "buffalo",
@@ -3077,7 +3077,7 @@
   "c": "IT",
   "ko": "Galleria Estense",
   "en": "Galleria Estense",
-  "n": 74
+  "n": 75
  },
  {
   "k": "dmoderneparis",
@@ -3813,7 +3813,7 @@
   "c": "US",
   "ko": "노먼 록웰 박물관",
   "en": "Norman Rockwell Museum",
-  "n": 23
+  "n": 22
  },
  {
   "k": "taft",
