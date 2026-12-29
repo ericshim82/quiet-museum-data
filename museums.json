@@ -5,7 +5,7 @@
   "c": "FR",
   "ko": "루브르 박물관",
   "en": "Louvre",
-  "n": 4910
+  "n": 4909
  },
  {
   "k": "orsay",
@@ -93,7 +93,7 @@
   "c": "IT",
   "ko": "우피치 미술관",
   "en": "Uffizi",
-  "n": 799
+  "n": 798
  },
  {
   "k": "brera",
@@ -165,7 +165,7 @@
   "c": "RU",
   "ko": "에르미타주 미술관",
   "en": "Hermitage Museum",
-  "n": 3468
+  "n": 3467
  },
  {
   "k": "natmus",
@@ -173,7 +173,7 @@
   "c": "SE",
   "ko": "스웨덴 국립미술관",
   "en": "Nationalmuseum",
-  "n": 6998
+  "n": 6997
  },
  {
   "k": "nga",
@@ -189,7 +189,7 @@
   "c": "US",
   "ko": "시카고 미술관",
   "en": "Art Institute of Chicago",
-  "n": 1622
+  "n": 1621
  },
  {
   "k": "mfa",
@@ -485,7 +485,7 @@
   "c": "CH",
   "ko": "바젤 미술관",
   "en": "Kunstmuseum Basel",
-  "n": 456
+  "n": 457
  },
  {
   "k": "zurich",
@@ -549,7 +549,7 @@
   "c": "RU",
   "ko": "트레티야코프 미술관",
   "en": "Tretyakov Gallery",
-  "n": 1019
+  "n": 1020
  },
  {
   "k": "rusmus",
@@ -589,7 +589,7 @@
   "c": "CZ",
   "ko": "프라하 국립미술관",
   "en": "National Gallery Prague",
-  "n": 1335
+  "n": 1333
  },
  {
   "k": "budapest",
@@ -613,7 +613,7 @@
   "c": "IL",
   "ko": "이스라엘 박물관",
   "en": "Israel Museum",
-  "n": 115
+  "n": 114
  },
  {
   "k": "palace",
@@ -821,7 +821,7 @@
   "c": "GB",
   "ko": "빅토리아 앤드 앨버트 박물관",
   "en": "Victoria and Albert Museum",
-  "n": 2181
+  "n": 2180
  },
  {
   "k": "bl",
@@ -1093,7 +1093,7 @@
   "c": "US",
   "ko": "노턴 사이먼 미술관",
   "en": "Norton Simon Museum",
-  "n": 250
+  "n": 249
  },
  {
   "k": "worcester",
@@ -1101,7 +1101,7 @@
   "c": "US",
   "ko": "우스터 미술관",
   "en": "Worcester Art Museum",
-  "n": 247
+  "n": 248
  },
  {
   "k": "crystal",
@@ -1397,7 +1397,7 @@
   "c": "DE",
   "ko": "드레스덴 국립미술관",
   "en": "Dresden State Art Collections",
-  "n": 1678
+  "n": 1680
  },
  {
   "k": "lenbach",
@@ -1613,7 +1613,7 @@
   "c": "GB",
   "ko": "테이트 (전체 컬렉션)",
   "en": "Tate (whole collection)",
-  "n": 2267
+  "n": 2268
  },
  {
   "k": "rce",
@@ -1629,7 +1629,7 @@
   "c": "GB",
   "ko": "글래스고 박물관",
   "en": "Glasgow Museums",
-  "n": 1395
+  "n": 1396
  },
  {
   "k": "sheffield",
@@ -1941,7 +1941,7 @@
   "c": "GB",
   "ko": "켄우드 하우스",
   "en": "Kenwood House",
-  "n": 238
+  "n": 237
  },
  {
   "k": "mnam",
@@ -2341,7 +2341,7 @@
   "c": "IT",
   "ko": "카스텔베키오 박물관",
   "en": "Castelvecchio Museum",
-  "n": 201
+  "n": 200
  },
  {
   "k": "lautrec",
@@ -3381,7 +3381,7 @@
   "c": "IT",
   "ko": "Bologna City Art Collections",
   "en": "Bologna City Art Collections",
-  "n": 43
+  "n": 44
  },
  {
   "k": "seattle",
@@ -3421,7 +3421,7 @@
   "c": "US",
   "ko": "기념 미술관",
   "en": "Memorial Art Gallery",
-  "n": 40
+  "n": 41
  },
  {
   "k": "feodosiaikaivazovs",
@@ -4045,7 +4045,7 @@
   "c": "US",
   "ko": "인디애나 대학교 에스케나지 미술관",
   "en": "Eskenazi Museum of Art",
-  "n": 15
+  "n": 18
  },
  {
   "k": "towneleyhalland",
@@ -4117,7 +4117,7 @@
   "c": "IT",
   "ko": "San Zaccaria",
   "en": "San Zaccaria",
-  "n": 15
+  "n": 18
  },
  {
   "k": "peggyguggenheimcol",
@@ -5165,7 +5165,7 @@
   "c": "IT",
   "ko": "Palazzo d'Accursio",
   "en": "Palazzo d'Accursio",
-  "n": 2
+  "n": 1
  },
  {
   "k": "polishlibraryinpar",
@@ -5773,7 +5773,7 @@
   "c": "IT",
   "ko": "나폴리 대성당",
   "en": "Naples Cathedral",
-  "n": 1
+  "n": 2
  },
  {
   "k": "stcyrilschurch",
