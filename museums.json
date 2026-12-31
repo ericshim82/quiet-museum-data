@@ -485,7 +485,7 @@
   "c": "CH",
   "ko": "바젤 미술관",
   "en": "Kunstmuseum Basel",
-  "n": 458
+  "n": 460
  },
  {
   "k": "zurich",
@@ -525,7 +525,7 @@
   "c": "NO",
   "ko": "노르웨이 국립미술관",
   "en": "Nasjonalmuseet",
-  "n": 2602
+  "n": 2605
  },
  {
   "k": "gothenburg",
@@ -685,7 +685,7 @@
   "c": "US",
   "ko": "하버드 미술관",
   "en": "Harvard Art Museums",
-  "n": 1924
+  "n": 1925
  },
  {
   "k": "frick",
@@ -725,7 +725,7 @@
   "c": "US",
   "ko": "세인트루이스 미술관",
   "en": "Saint Louis Art Museum",
-  "n": 468
+  "n": 467
  },
  {
   "k": "mfah",
@@ -973,7 +973,7 @@
   "c": "DE",
   "ko": "베를린 구 국립미술관",
   "en": "Alte Nationalgalerie",
-  "n": 709
+  "n": 712
  },
  {
   "k": "leipzig",
@@ -1397,7 +1397,7 @@
   "c": "DE",
   "ko": "드레스덴 국립미술관",
   "en": "Dresden State Art Collections",
-  "n": 1681
+  "n": 1685
  },
  {
   "k": "lenbach",
@@ -1405,7 +1405,7 @@
   "c": "DE",
   "ko": "렌바흐하우스",
   "en": "Lenbachhaus",
-  "n": 429
+  "n": 430
  },
  {
   "k": "kassel",
@@ -1477,7 +1477,7 @@
   "c": "NO",
   "ko": "코데 미술관",
   "en": "KODE Bergen",
-  "n": 292
+  "n": 293
  },
  {
   "k": "estonia",
